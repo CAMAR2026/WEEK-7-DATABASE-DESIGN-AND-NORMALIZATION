@@ -26,7 +26,6 @@ VALUES
 SELECT * FROM ProductDetail_1NF;
 
 
-
 -- ==========================================
 -- QUESTION 2: ACHIEVING SECOND NORMAL FORM (2NF)
 -- ==========================================
@@ -72,6 +71,7 @@ SELECT * FROM Orders;
 
 -- Display OrderItems records
 SELECT * FROM OrderItems;
+
 
 -- ==========================================
 -- VERIFICATION: DISPLAY NORMALIZED DATA
